@@ -128,7 +128,6 @@ def oblicz(lista):
 
 
 print("Kalkulator ONP (wpisz 'koniec', aby zakonczyc)")
-print("-" * 45)
 
 while True:
     wyr = input("Podaj wyrazenie: ").strip()
@@ -144,5 +143,3 @@ while True:
     if wynik is not None:
         print("ONP:", " ".join(map(str, postac)))
         print("Wynik:", wynik)
-
-    print("-" * 45)
